@@ -1,0 +1,98 @@
+````markdown
+# Simple Traditional Chatbot (MSAI-631 Project)
+
+## Project Overview
+This project demonstrates a simple traditional chatbot implemented in Python, inspired by the Microsoft Bot Framework (MBF) EchoBot sample. The chatbot is designed to:
+
+- Respond to multiple prompts, including greetings and custom commands
+- Provide a list of its capabilities (`help` command)
+- Handle malformed input (e.g., empty messages)
+- Be extendable for future integration with AI services such as Azure Cognitive Services
+
+This project fulfills the requirements for the MSAI-631 Artificial Intelligence for Human-Computer Interaction course.
+
+---
+
+## Features
+- Greeting response (`hello`, `hi`)
+- List of capabilities (`help`)
+- Reverse user input (`reverse <text>`)
+- Current time (`time`)
+- Word count in a sentence (`count <sentence>`)
+- Handles empty or malformed input
+- Exit command (`exit`)
+
+---
+
+## Setup Instructions
+
+1. **Clone the repository:**
+
+```bash
+git clone https://github.com/yourusername/simple-traditional-chatbot.git
+cd simple-traditional-chatbot
+````
+
+2. **Create a Python environment (recommended using Anaconda):**
+
+```bash
+conda create --name MSAI631_MBF python==3.8.2
+conda activate MSAI631_MBF
+```
+
+3. **Install dependencies (if using MBF libraries):**
+
+```bash
+pip install -r requirements.txt
+```
+
+> Note: If not using MBF, no additional dependencies are required for the simplified Python chatbot.
+
+4. **Run the chatbot:**
+
+```bash
+python app.py
+```
+
+---
+
+## Usage
+
+* Type `hello` or `hi` → Bot responds with a greeting
+* Type `help` → Bot lists capabilities
+* Type `reverse <text>` → Bot reverses your input
+* Type `time` → Bot shows the current time
+* Type `count <sentence>` → Bot counts words
+* Type `exit` → Bot terminates the session
+
+Example:
+
+```
+You: hello
+Chatbot: Hello! I am your simple chatbot. Type 'help' to see what I can do.
+```
+
+---
+
+## Project Structure
+
+```
+simple-traditional-chatbot/
+│
+├── app.py                 # Main chatbot script
+├── requirements.txt       # Required libraries (optional if using MBF)
+├── README.md              # Project documentation
+└── (Optional folders)    # For future extensions, e.g., bots, config, data
+```
+
+---
+
+## References (APA)
+
+Anaconda, Inc. (2017). *Managing environments.* [https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
+
+Følstad, A., & Brandtzaeg, P. B. (2017). Chatbots and the new world of HCI. *Interactions, 24*(4), 38–42. [https://doi.org/10.1145/3085558](https://doi.org/10.1145/3085558)
+
+Microsoft. (n.d.). *Microsoft Bot Framework.* [https://dev.botframework.com/](https://dev.botframework.com/)
+
+
